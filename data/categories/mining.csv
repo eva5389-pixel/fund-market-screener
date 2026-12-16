@@ -1,4 +1,4 @@
 ﻿rank,category_name,name,moneydj_id,twelve_data_symbol,benchmark,distribution,daily_change,return_1m,return_3m,momentum_6m,return_1y,momentum_acceleration,benchmark_return_1y,excess_return_1y,sharpe,max_drawdown,recovery_days,score,signal,status,data_source,data_date
 1,礦業,富蘭克林華美天然資源組合基金,ACFT10,,PICK,否,0.98,-7.77,-14.58,-18.31,-7.13,4.80,-15.43,8.30,-0.080,-18.77,,-0.281,賣出,沿用上次資料（2026-08-25）,合庫 MoneyDJ 公開網頁（爬蟲）,2026-08-25
-2,礦業,晉達環球策略基金-環球天然資源基金A累積股份,GSFF7,,PICK,否,-0.37,-9.76,-16.28,-10.08,5.69,19.44,27.65,-21.96,0.090,-15.77,37.0,-0.324,賣出,沿用上次資料（2026-08-25）,合庫 MoneyDJ 公開網頁（爬蟲）,2026-08-25
+2,礦業,晉達環球策略基金-環球天然資源基金A累積股份,GSFF7,,PICK,否,-0.37,-10.72,-17.79,-10.15,4.56,19.44,25.52,-20.96,0.070,-15.77,37.0,-0.330,賣出,沿用上次資料（2026-08-25）,合庫 MoneyDJ 公開網頁（爬蟲）,2026-08-25
 3,礦業,復華全球原物料基金,ACFH26,,PICK,否,1.38,-9.37,-26.08,-44.94,-19.46,-35.18,-31.14,11.68,-0.130,-39.59,,-0.751,賣出,沿用上次資料（2026-08-25）,合庫 MoneyDJ 公開網頁（爬蟲）,2026-08-25
